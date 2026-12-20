@@ -1,7 +1,7 @@
 services:
 
   api-usuarios:
-    build: ./login
+    build: .
     container_name: api-usuarios
     ports: 
       - "8080:8080"
