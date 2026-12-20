@@ -1,0 +1,27 @@
+services:
+
+  api-usuarios:
+    build: ./login
+    container_name: api-usuarios
+    ports: 
+      - "8080:8080"
+    environment:
+      MONGO_URL: mongodb://mongo-usuarios:27017
+    depends_on: 
+      - mongodb
+    networks: 
+      - Back
+
+  mongodb:
+    container_name: mongo-usuarios
+    image: mongo:7 #No expone puerto, solo habla por vpnet
+    volumes: 
+      - mongo_vol:/data/db
+    networks: 
+      - Back
+
+volumes: 
+  mongo_vol:
+networks: 
+  Back:
+    driver: bridge

@@ -1,0 +1,4 @@
+# Directorios que serán ignorados por Docker
+.venv/
+__pycache__/
+*.pyc
