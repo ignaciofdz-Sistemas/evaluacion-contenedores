@@ -41,11 +41,10 @@ API REST hecha en **Python y FastAPI** con un CRUD de **usuarios** (nombre, cont
 ├── docker-compose.yml
 ├── README.md
 ├── .gitignore
-└── login/
-    ├── Dockerfile
-    ├── .dockerignore
-    ├── requirements.txt     # versiones fijadas
-    └── main.py              # API FastAPI
+├── Dockerfile
+├── .dockerignore
+├── requirements.txt     # versiones fijadas
+└── main.py              # API FastAPI
 ```
 
 ---
